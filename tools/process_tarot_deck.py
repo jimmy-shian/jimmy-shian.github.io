@@ -15,7 +15,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 TARGET_WIDTH = 756
 TARGET_HEIGHT = 1209
-BRAIN_DIR = r"C:\Users\Administrator\.gemini\antigravity\brain\82f9a6dd-3a20-4c50-9ce0-ba5ee8509c0a"
+BRAIN_DIR = r"C:\Users\botsz\.gemini\antigravity\brain\82f9a6dd-3a20-4c50-9ce0-ba5ee8509c0a"
 
 os.makedirs('images/tarot/master', exist_ok=True)
 os.makedirs('images/tarot/web', exist_ok=True)
