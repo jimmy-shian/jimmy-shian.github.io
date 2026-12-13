@@ -65,13 +65,12 @@ def run_tests():
     print("\n--- 檢查檔案圖片與載入路徑 ---")
     
     # Check if images directory exists
-    images_dir = "images"
+    images_dir = os.path.join("images", "tarot", "web")
     if not os.path.exists(images_dir):
-        print("  [FAIL] images 目錄不存在！")
+        print("  [FAIL] images/tarot/web 目錄不存在！")
         tests_failed += 1
     else:
-        # Check specific webp files
-        required_webp = ["card_back.webp", "card_frame.webp", "Fool_I.webp", "Magician_II.webp", "World.webp"]
+        required_webp = ["card_back.webp", "major_00.webp", "major_01.webp", "major_21.webp"]
         for f in required_webp:
             path = os.path.join(images_dir, f)
             if os.path.exists(path):
