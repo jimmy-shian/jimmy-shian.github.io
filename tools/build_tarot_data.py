@@ -447,9 +447,7 @@ with open('tarot/tarot-meanings.json', 'w', encoding='utf-8') as f:
 assets_dict = {
     "card_back": {
         "web": "images/tarot/web/card_back.webp",
-        "thumb": "images/tarot/thumb/card_back.webp",
-        "master": "images/tarot/master/card_back.png",
-        "legacy": "images/card_back.png"
+        "thumb": "images/tarot/thumb/card_back.webp"
     },
     "cards": {}
 }
@@ -457,8 +455,7 @@ for c in CARDS:
     cid = c["id"]
     assets_dict["cards"][cid] = {
         "web": f"images/tarot/web/{cid}.webp",
-        "thumb": f"images/tarot/thumb/{cid}.webp",
-        "master": f"images/tarot/master/{cid}.png"
+        "thumb": f"images/tarot/thumb/{cid}.webp"
     }
 with open('tarot/tarot-assets.json', 'w', encoding='utf-8') as f:
     json.dump(assets_dict, f, ensure_ascii=False, indent=2)

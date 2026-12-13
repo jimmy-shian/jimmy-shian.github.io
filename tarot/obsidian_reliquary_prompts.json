@@ -1,0 +1,548 @@
+[
+  {
+    "id": "major_00",
+    "numeral": "0",
+    "titleEn": "The Fool",
+    "gems": "Aquamarine (#3A9AA3) and White Diamond (#C4C8D0)",
+    "scene": "A featureless faceted stained-glass silhouette of a cosmic traveler stepping fearlessly toward the edge of a floating obsidian crystal cliff, accompanied by a leaping white-diamond spirit hound, gazing upward at a radiant astrolabe sun with delicate celestial star charts."
+  },
+  {
+    "id": "major_01",
+    "numeral": "I",
+    "titleEn": "The Magician",
+    "gems": "Ruby (#A82D43) and Topaz (#D49A35)",
+    "scene": "A luminous featureless faceted stained-glass silhouette of a sovereign arcanist standing in a ritual pose, one hand channeling starlight from the heavens and the other directing energy into an obsidian altar, a glowing golden lemniscate halo floating above, surrounded by four floating elemental sacred-geometry emblems (flame, chalice, blade, pentagram)."
+  },
+  {
+    "id": "major_02",
+    "numeral": "II",
+    "titleEn": "The High Priestess",
+    "gems": "Sapphire (#2456A6) and White Diamond (#C4C8D0)",
+    "scene": "A serene veiled priestess silhouette rendered in faceted sapphire and diamond stained glass, seated between two carved obsidian temple pillars, holding a glowing crescent-moon astrolabe scroll over a still reflective mirror pool etched with lunar phases and sacred veil geometry."
+  },
+  {
+    "id": "major_03",
+    "numeral": "III",
+    "titleEn": "The Empress",
+    "gems": "Emerald (#16765B) and Topaz (#D49A35)",
+    "scene": "A regal crowned goddess silhouette crafted from emerald and warm topaz faceted stained glass, enthroned amid stylized golden celestial wheat stalks, blooming sacred lotus filigree, and a halo of twelve stars radiating abundance and creation."
+  },
+  {
+    "id": "major_04",
+    "numeral": "IV",
+    "titleEn": "The Emperor",
+    "gems": "Ruby (#A82D43) and Garnet (#753C28)",
+    "scene": "An imposing armored sovereign silhouette in deep ruby and garnet faceted stained glass, seated upon a monumental angular obsidian throne adorned with sculpted golden ram-horn finials, holding a solar orb and geometric scepter beneath a crown of architectural sacred geometry."
+  },
+  {
+    "id": "major_05",
+    "numeral": "V",
+    "titleEn": "The Hierophant",
+    "gems": "Amethyst (#7046A0) and Topaz (#D49A35)",
+    "scene": "A towering temple sage silhouette in amethyst and topaz stained glass standing before an arched obsidian sanctum, raising a ceremonial triple-crowned staff while two crossed golden keys of sacred wisdom float symmetrically in front of an etched celestial halo."
+  },
+  {
+    "id": "major_06",
+    "numeral": "VI",
+    "titleEn": "The Lovers",
+    "gems": "Ruby (#A82D43) and Aquamarine (#3A9AA3)",
+    "scene": "Two intertwined luminous faceted stained-glass silhouettes—one in warm ruby, one in serene aquamarine—reaching toward each other beneath the outspread golden metalwork wings of a radiant celestial angel and a glowing twin-ringed solar eclipse symbolizing sacred union and choice."
+  },
+  {
+    "id": "major_07",
+    "numeral": "VII",
+    "titleEn": "The Chariot",
+    "gems": "Sapphire (#2456A6) and White Diamond (#C4C8D0)",
+    "scene": "A triumphant winged sentinel silhouette in sapphire and diamond stained glass commanding a sleek golden celestial chariot, flanked by two mirrored sphinx silhouettes—one obsidian-silver, one white-diamond—surging forward under a starry temple canopy of willpower and mastery."
+  },
+  {
+    "id": "major_08",
+    "numeral": "VIII",
+    "titleEn": "Strength",
+    "gems": "Topaz (#D49A35) and Ruby (#A82D43)",
+    "scene": "A graceful luminous figure silhouette in topaz and pale gold stained glass gently embracing a majestic faceted ruby-and-gold celestial lion silhouette, a glowing infinity halo crowning them both, conveying quiet inner courage and serene taming of primal fire."
+  },
+  {
+    "id": "major_09",
+    "numeral": "IX",
+    "titleEn": "The Hermit",
+    "gems": "Sapphire (#2456A6) and Topaz (#D49A35)",
+    "scene": "A solitary cloaked pilgrim silhouette in deep sapphire and antique silver stained glass standing atop a stark obsidian mountain ridge, lifting a hanging golden temple lantern housing a radiant six-pointed topaz star that illuminates the surrounding dark star-charted void."
+  },
+  {
+    "id": "major_10",
+    "numeral": "X",
+    "titleEn": "Wheel of Fortune",
+    "gems": "Topaz (#D49A35) and Aquamarine (#3A9AA3)",
+    "scene": "A monumental sacred celestial wheel of ancient temple metalwork inlaid with topaz and aquamarine stained glass, etched with alchemical symbols and lunar cycles, crowned by a golden sphinx silhouette and flanked by ascending serpent and descending jackal filigree—strictly sacred astronomy, NO mechanical gears."
+  },
+  {
+    "id": "major_11",
+    "numeral": "XI",
+    "titleEn": "Justice",
+    "gems": "Emerald (#16765B) and White Diamond (#C4C8D0)",
+    "scene": "A strictly symmetrical blindfolded arbiter silhouette in emerald and white-diamond faceted stained glass, holding a perfectly balanced golden beam scale in one hand and a vertical double-edged diamond sword in the other against geometric temple pillars of cosmic law."
+  },
+  {
+    "id": "major_12",
+    "numeral": "XII",
+    "titleEn": "The Hanged Man",
+    "gems": "Aquamarine (#3A9AA3) and Amethyst (#7046A0)",
+    "scene": "A serene suspended silhouette in aquamarine and amethyst stained glass hanging inverted from a stylized golden sacred-tree archway, hands calm and posture peaceful, while a brilliant radiant geometric halo blooms around the inverted head symbolizing enlightened new perspective."
+  },
+  {
+    "id": "major_13",
+    "numeral": "XIII",
+    "titleEn": "Death",
+    "gems": "White Diamond (#C4C8D0) and Garnet (#753C28)",
+    "scene": "A solemn skeletal reaper silhouette cloaked in blackened metalwork and pale white-diamond stained glass, riding a graceful spectral steed silhouette beneath a rising golden dawn eclipse and a blooming sacred white rose emblem symbolizing profound transformation and rebirth."
+  },
+  {
+    "id": "major_14",
+    "numeral": "XIV",
+    "titleEn": "Temperance",
+    "gems": "Aquamarine (#3A9AA3) and Topaz (#D49A35)",
+    "scene": "A majestic winged angel silhouette in translucent aquamarine and golden topaz stained glass standing poised between obsidian shore and starry water, pouring a luminous continuous ribbon of liquid light gracefully between two ornate golden alchemical chalices."
+  },
+  {
+    "id": "major_15",
+    "numeral": "XV",
+    "titleEn": "The Devil",
+    "gems": "Ruby (#A82D43) and Garnet (#753C28)",
+    "scene": "A dramatic horned abyssal deity silhouette in blackened metalwork and smoldering ruby-garnet stained glass with sweeping bat-like filigree wings, perched upon an obsidian pedestal while delicate golden chains loop loosely around two mirrored shadow silhouettes below, evoking temptation and self-imposed bondage."
+  },
+  {
+    "id": "major_16",
+    "numeral": "XVI",
+    "titleEn": "The Tower",
+    "gems": "Ruby (#A82D43) and Topaz (#D49A35)",
+    "scene": "A tall obsidian monolith spire shattered at its gilded crown by a jagged blazing bolt of topaz-and-white celestial lightning, shards of ruby stained glass and golden sparks cascading symmetrically into the starry night sky, embodying sudden awakening and collapse of illusion."
+  },
+  {
+    "id": "major_17",
+    "numeral": "XVII",
+    "titleEn": "The Star",
+    "gems": "Sapphire (#2456A6) and Aquamarine (#3A9AA3)",
+    "scene": "A graceful kneeling celestial maiden silhouette in aquamarine and sapphire stained glass beside a mirrored cosmic pool, pouring shimmering streams of starlight from two vessels beneath one colossal radiant eight-pointed golden star and seven smaller constellations of hope."
+  },
+  {
+    "id": "major_18",
+    "numeral": "XVIII",
+    "titleEn": "The Moon",
+    "gems": "Sapphire (#2456A6) and Amethyst (#7046A0)",
+    "scene": "A luminous full moon containing an inner crescent eclipse glowing in amethyst and silver-sapphire stained glass between two distant obsidian obelisk towers, a winding moonlit path stretching from a misty reflective pool where two mirrored spirit wolves gaze upward into illusion and subconscious mystery."
+  },
+  {
+    "id": "major_19",
+    "numeral": "XIX",
+    "titleEn": "The Sun",
+    "gems": "Topaz (#D49A35) and White Diamond (#C4C8D0)",
+    "scene": "A colossal radiant solar mandala in blazing golden topaz and white-diamond stained glass emitting symmetrical filigree sunbeams over a joyful luminous white celestial steed silhouette leaping through stylized golden sunflowers, radiating pure clarity, vitality, and triumph."
+  },
+  {
+    "id": "major_20",
+    "numeral": "XX",
+    "titleEn": "Judgement",
+    "gems": "White Diamond (#C4C8D0) and Topaz (#D49A35)",
+    "scene": "A grand celestial archangel silhouette with expansive golden-wire wings descending through parted obsidian clouds, sounding a luminous golden trumpet whose harmonic geometric ripples awaken rising translucent white-diamond spirit silhouettes ascending toward spiritual rebirth."
+  },
+  {
+    "id": "major_21",
+    "numeral": "XXI",
+    "titleEn": "The World",
+    "gems": "Emerald (#16765B) and Amethyst (#7046A0)",
+    "scene": "A triumphant cosmic dancer silhouette in luminous amethyst and gold stained glass floating weightlessly at the center of a grand oval emerald-and-gold laurel mandala, flanked in the four corners by subtle golden metalwork emblems of the lion, eagle, bull, and angel signifying ultimate completion."
+  },
+  {
+    "id": "wands_01",
+    "numeral": "I",
+    "titleEn": "Ace of Wands",
+    "gems": "Ruby (#A82D43) and Topaz (#D49A35)",
+    "scene": "A single monumental ancient-gold relic staff igniting with a spiraling flame of faceted ruby and topaz stained glass, sprouting stylized golden metallic leaves as it emerges vertically from a radiant celestial ring of sparks—pure creative ignition and primal willpower."
+  },
+  {
+    "id": "wands_02",
+    "numeral": "II",
+    "titleEn": "Two of Wands",
+    "gems": "Topaz (#D49A35) and Garnet (#753C28)",
+    "scene": "A visionary silhouette standing upon a high obsidian temple balcony, holding a glowing golden armillary sphere in one palm while gazing across an expansive star-charted horizon toward distant constellations—bold planning, ambition, and commanding the future."
+  },
+  {
+    "id": "wands_03",
+    "numeral": "III",
+    "titleEn": "Three of Wands",
+    "gems": "Topaz (#D49A35) and Ruby (#A82D43)",
+    "scene": "A poised explorer silhouette standing atop an obsidian cliff overlooking a glowing golden horizon where stylized celestial sails glide across starry currents, a single radiant beacon staff planted beside them—expansion, foresight, and ventures taking flight."
+  },
+  {
+    "id": "wands_04",
+    "numeral": "IV",
+    "titleEn": "Four of Wands",
+    "gems": "Topaz (#D49A35) and Emerald (#16765B)",
+    "scene": "An ornate symmetrical temple sanctuary archway woven with glowing golden garlands and faceted topaz-and-emerald light, framing two joyful silhouettes raising radiant flames in celebration beneath a harmonious geometric star canopy—homecoming, milestone, and joy."
+  },
+  {
+    "id": "wands_05",
+    "numeral": "V",
+    "titleEn": "Five of Wands",
+    "gems": "Ruby (#A82D43) and Topaz (#D49A35)",
+    "scene": "A dynamic vortex of intersecting golden lightning-like arcs and competing fiery phoenix-wing silhouettes clashing in a dramatic radial burst of ruby and topaz stained glass—intense rivalry, creative friction, and spirited contest without drawing literal cluttered sticks."
+  },
+  {
+    "id": "wands_06",
+    "numeral": "VI",
+    "titleEn": "Six of Wands",
+    "gems": "Topaz (#D49A35) and Ruby (#A82D43)",
+    "scene": "A victorious crowned silhouette riding a proud faceted golden-and-ruby steed silhouette beneath a glowing floating golden laurel wreath and rays of triumph—public recognition, honor, and glorious ascent."
+  },
+  {
+    "id": "wands_07",
+    "numeral": "VII",
+    "titleEn": "Seven of Wands",
+    "gems": "Ruby (#A82D43) and Topaz (#D49A35)",
+    "scene": "A lone fearless guardian silhouette in faceted ruby and topaz stained glass perched high atop an obsidian temple peak, holding a single blazing golden relic staff that projects a radiant sacred-geometry shield repelling dark geometric shadow-rays surging from the abyss below—unwavering conviction and holding the high ground."
+  },
+  {
+    "id": "wands_08",
+    "numeral": "VIII",
+    "titleEn": "Eight of Wands",
+    "gems": "Topaz (#D49A35) and Aquamarine (#3A9AA3)",
+    "scene": "A sleek aerodynamic comet-like firebird silhouette streaking diagonally across a clear obsidian night sky, trailing luminous parallel ribbons of golden topaz light and speed-lines of sacred geometry—swift momentum, sudden news, and unstoppable acceleration."
+  },
+  {
+    "id": "wands_09",
+    "numeral": "IX",
+    "titleEn": "Nine of Wands",
+    "gems": "Garnet (#753C28) and Topaz (#D49A35)",
+    "scene": "A battle-tested sentinel silhouette in weathered garnet and bronze-gold stained glass leaning vigilantly on a glowing staff before a tall geometric wall of obsidian-and-gold light, embers drifting through the air—resilience, endurance, and final steadfast defense."
+  },
+  {
+    "id": "wands_10",
+    "numeral": "X",
+    "titleEn": "Ten of Wands",
+    "gems": "Garnet (#753C28) and Ruby (#A82D43)",
+    "scene": "A bowed solitary figure silhouette rendered in heavy dark garnet and smoldering ruby stained glass, carrying an immense glowing golden celestial sphere of fire upon their shoulders as they trudge up obsidian steps toward a distant glowing sanctuary gate—heavy burden and perseverance near the finish."
+  },
+  {
+    "id": "wands_page",
+    "numeral": "PAGE",
+    "titleEn": "Page of Wands",
+    "gems": "Topaz (#D49A35) and Ruby (#A82D43)",
+    "scene": "A youthful curious acolyte silhouette in bright topaz and ruby stained glass standing amid stylized golden desert dunes, gazing in wonder at a small floating flame-spark hovering above a slender golden wand—enthusiasm, fresh inspiration, and fearless curiosity."
+  },
+  {
+    "id": "wands_knight",
+    "numeral": "KNIGHT",
+    "titleEn": "Knight of Wands",
+    "gems": "Ruby (#A82D43) and Topaz (#D49A35)",
+    "scene": "A charging fiery knight silhouette in blazing ruby and topaz stained glass mounted on a rearing flame-maned steed silhouette, cloak trailing golden sparks across sacred geometric wind arcs—bold passion, daring adventure, and unstoppable drive."
+  },
+  {
+    "id": "wands_queen",
+    "numeral": "QUEEN",
+    "titleEn": "Queen of Wands",
+    "gems": "Topaz (#D49A35) and Ruby (#A82D43)",
+    "scene": "A magnetic crowned queen silhouette in radiant topaz and ruby stained glass seated upon a lion-crested obsidian throne, holding a glowing golden sunflower emblem while a sleek obsidian-and-gold cat silhouette rests gracefully at her side—charisma, warmth, and fearless confidence."
+  },
+  {
+    "id": "wands_king",
+    "numeral": "KING",
+    "titleEn": "King of Wands",
+    "gems": "Ruby (#A82D43) and Topaz (#D49A35)",
+    "scene": "A commanding sovereign silhouette in deep ruby and molten topaz stained glass enthroned beneath a colossal sculpted golden salamander-and-flame halo, holding a blazing scepter—visionary leadership, creative mastery, and indomitable will."
+  },
+  {
+    "id": "cups_01",
+    "numeral": "I",
+    "titleEn": "Ace of Cups",
+    "gems": "Aquamarine (#3A9AA3) and Sapphire (#2456A6)",
+    "scene": "A single monumental ornate golden temple chalice overflowing with luminous faceted aquamarine and sapphire stained-glass streams cascading into a sacred geometric lotus pool below, crowned by a descending white-diamond dove silhouette—pure emotional awakening and overflowing grace."
+  },
+  {
+    "id": "cups_02",
+    "numeral": "II",
+    "titleEn": "Two of Cups",
+    "gems": "Aquamarine (#3A9AA3) and Ruby (#A82D43)",
+    "scene": "Two facing luminous silhouettes in aquamarine and warm rose-ruby stained glass raising glowing chalices in a symmetrical toast beneath an ornate golden winged caduceus emblem—soulful harmony, mutual devotion, and sacred partnership."
+  },
+  {
+    "id": "cups_03",
+    "numeral": "III",
+    "titleEn": "Three of Cups",
+    "gems": "Aquamarine (#3A9AA3) and Topaz (#D49A35)",
+    "scene": "Three graceful dancing silhouettes in aquamarine, gold topaz, and silver stained glass linked in a joyous circular mandala beneath blossoming filigree vines and sparkling droplets of light—friendship, shared celebration, and kindred abundance."
+  },
+  {
+    "id": "cups_04",
+    "numeral": "IV",
+    "titleEn": "Four of Cups",
+    "gems": "Sapphire (#2456A6) and Amethyst (#7046A0)",
+    "scene": "A contemplative seated silhouette in muted sapphire and amethyst stained glass resting beneath a weeping golden metallic willow, head bowed in quiet detachment while a single luminous chalice descends unseen from a silver crescent cloud above—introspection, apathy, and overlooked blessings."
+  },
+  {
+    "id": "cups_05",
+    "numeral": "V",
+    "titleEn": "Five of Cups",
+    "gems": "Sapphire (#2456A6) and Garnet (#753C28)",
+    "scene": "A solitary cloaked silhouette in deep sapphire and dark garnet stained glass gazing down at shimmering spilled pools of dark crimson glass before them, while behind them a quiet golden bridge arches over moonlit water toward two upright glowing light vessels—grief, remembrance, and remaining hope."
+  },
+  {
+    "id": "cups_06",
+    "numeral": "VI",
+    "titleEn": "Six of Cups",
+    "gems": "Aquamarine (#3A9AA3) and Topaz (#D49A35)",
+    "scene": "A tender nostalgic silhouette in soft aquamarine and warm topaz stained glass cradling a glowing golden chalice blooming with luminous white-star flowers inside an enclosed sacred temple garden—innocence, cherished memories, and gentle reunion."
+  },
+  {
+    "id": "cups_07",
+    "numeral": "VII",
+    "titleEn": "Seven of Cups",
+    "gems": "Amethyst (#7046A0) and Aquamarine (#3A9AA3)",
+    "scene": "A dreaming silhouette standing before a swirling misty constellation of floating translucent amethyst and aquamarine mirage orbs containing shadowy crowns, serpents, castles, and jewels—tempting illusions, daydreams, and bewildering choices."
+  },
+  {
+    "id": "cups_08",
+    "numeral": "VIII",
+    "titleEn": "Eight of Cups",
+    "gems": "Sapphire (#2456A6) and Amethyst (#7046A0)",
+    "scene": "A lone resolute pilgrim silhouette in midnight sapphire and silver stained glass walking away from a quiet shadowed shoreline toward distant obsidian mountain peaks beneath a stark glowing lunar eclipse—courageous departure in search of deeper truth."
+  },
+  {
+    "id": "cups_09",
+    "numeral": "IX",
+    "titleEn": "Nine of Cups",
+    "gems": "Aquamarine (#3A9AA3) and Topaz (#D49A35)",
+    "scene": "A serene fulfilled silhouette seated within a radiant semicircular sanctuary alcove glowing with golden topaz and aquamarine stained-glass light, a shimmering halo of wish-stars arched overhead—deep contentment, gratitude, and wishes fulfilled."
+  },
+  {
+    "id": "cups_10",
+    "numeral": "X",
+    "titleEn": "Ten of Cups",
+    "gems": "Aquamarine (#3A9AA3) and Emerald (#16765B)",
+    "scene": "Two embracing silhouettes standing on a peaceful obsidian hill gazing up at a grand luminous celestial arc of faceted aquamarine, emerald, and golden stained glass spanning the starry sky above a tranquil temple river—lasting emotional harmony and spiritual sanctuary."
+  },
+  {
+    "id": "cups_page",
+    "numeral": "PAGE",
+    "titleEn": "Page of Cups",
+    "gems": "Aquamarine (#3A9AA3) and White Diamond (#C4C8D0)",
+    "scene": "A gentle dreamy youth silhouette in aquamarine and diamond stained glass standing by curling geometric waves, holding a glowing golden chalice from which a delicate leaping silver-and-blue celestial koi silhouette emerges—intuition, poetic wonder, and tender message."
+  },
+  {
+    "id": "cups_knight",
+    "numeral": "KNIGHT",
+    "titleEn": "Knight of Cups",
+    "gems": "Sapphire (#2456A6) and Aquamarine (#3A9AA3)",
+    "scene": "A graceful romantic knight silhouette in sapphire and aquamarine stained glass with winged helmet filigree, gliding serenely atop a white-diamond steed silhouette while extending a luminous golden chalice across misty geometric ripples—idealism, devotion, and heartfelt invitation."
+  },
+  {
+    "id": "cups_queen",
+    "numeral": "QUEEN",
+    "titleEn": "Queen of Cups",
+    "gems": "Aquamarine (#3A9AA3) and Sapphire (#2456A6)",
+    "scene": "An empathetic crowned queen silhouette in translucent aquamarine and deep sapphire stained glass enthroned at the edge of a starry tide, gazing deeply into an ornate lidded golden vessel radiating lunar reflections—profound intuition, compassion, and emotional depth."
+  },
+  {
+    "id": "cups_king",
+    "numeral": "KING",
+    "titleEn": "King of Cups",
+    "gems": "Sapphire (#2456A6) and Emerald (#16765B)",
+    "scene": "A composed sovereign silhouette in deep marine sapphire and sea-emerald stained glass seated calmly upon a floating obsidian throne amid dramatic stylized golden-lined ocean waves, holding a glowing chalice and trident-scepter—emotional mastery, wisdom, and calm in the storm."
+  },
+  {
+    "id": "swords_01",
+    "numeral": "I",
+    "titleEn": "Ace of Swords",
+    "gems": "White Diamond (#C4C8D0) and Sapphire (#2456A6)",
+    "scene": "A single razor-sharp vertical white-diamond and antique-silver blade piercing straight upward through a radiant golden royal crown and olive-laurel ring, splitting dark obsidian clouds with crisp geometric rays of pure truth and mental breakthrough."
+  },
+  {
+    "id": "swords_02",
+    "numeral": "II",
+    "titleEn": "Two of Swords",
+    "gems": "White Diamond (#C4C8D0) and Aquamarine (#3A9AA3)",
+    "scene": "A still blindfolded figure silhouette in pale diamond and cool aquamarine stained glass seated before a calm moonlit obsidian sea, holding two slender silver blades crossed symmetrically across the heart beneath a delicate waxing crescent—stalemate, guarded heart, and difficult truce."
+  },
+  {
+    "id": "swords_03",
+    "numeral": "III",
+    "titleEn": "Three of Swords",
+    "gems": "Ruby (#A82D43) and White Diamond (#C4C8D0)",
+    "scene": "A sculpted faceted ruby stained-glass heart suspended against dark storm-etched obsidian skies, cleanly pierced by three slender silver-diamond blades as delicate geometric silver teardrops fall symmetrically—painful truth, heartbreak, and cathartic release."
+  },
+  {
+    "id": "swords_04",
+    "numeral": "IV",
+    "titleEn": "Four of Swords",
+    "gems": "Sapphire (#2456A6) and White Diamond (#C4C8D0)",
+    "scene": "A tranquil resting knight silhouette in pale diamond and muted sapphire stained glass lying in peaceful stillness upon an obsidian sanctuary bier, hands folded in meditation beneath a quiet glowing cathedral rose-window halo—rest, recovery, and mental sanctuary."
+  },
+  {
+    "id": "swords_05",
+    "numeral": "V",
+    "titleEn": "Five of Swords",
+    "gems": "Garnet (#753C28) and White Diamond (#C4C8D0)",
+    "scene": "A sharp jagged silhouette standing alone beneath turbulent fractured silver-and-obsidian clouds, holding a cold gleaming blade while fractured shards of glass scatter across a barren wind-swept shore—hollow victory, bitter discord, and the cost of pride."
+  },
+  {
+    "id": "swords_06",
+    "numeral": "VI",
+    "titleEn": "Six of Swords",
+    "gems": "Aquamarine (#3A9AA3) and White Diamond (#C4C8D0)",
+    "scene": "A slender obsidian-and-gold ceremonial ferry gliding silently from choppy dark geometric waters toward a serene glassy horizon, carrying a cloaked silhouette guided by a glowing guiding star—transition, healing passage, and leaving turmoil behind."
+  },
+  {
+    "id": "swords_07",
+    "numeral": "VII",
+    "titleEn": "Seven of Swords",
+    "gems": "Amethyst (#7046A0) and White Diamond (#C4C8D0)",
+    "scene": "A sleek hooded shadow-fox or cunning stealth silhouette in smoky amethyst and silver stained glass slipping silently between geometric temple shadows under a sliver of hidden moon, carrying a single concealed gleaming blade—strategy, secrecy, and clever evasion."
+  },
+  {
+    "id": "swords_08",
+    "numeral": "VIII",
+    "titleEn": "Eight of Swords",
+    "gems": "Sapphire (#2456A6) and White Diamond (#C4C8D0)",
+    "scene": "A blindfolded silhouette in pale silver and cold sapphire stained glass standing encircled by a tall vertical cage of luminous geometric light-bars, yet an open unguarded doorway of golden light shines clearly right behind them—mental entrapment and self-made limits."
+  },
+  {
+    "id": "swords_09",
+    "numeral": "IX",
+    "titleEn": "Nine of Swords",
+    "gems": "Amethyst (#7046A0) and Garnet (#753C28)",
+    "scene": "A solitary silhouette curled in quiet anguish within a dark obsidian chamber as sharp radiant geometric shadow-shards and sleepless crescent arcs loom overhead in deep amethyst and dark garnet—anxiety, midnight dread, and racing thoughts."
+  },
+  {
+    "id": "swords_10",
+    "numeral": "X",
+    "titleEn": "Ten of Swords",
+    "gems": "Garnet (#753C28) and Topaz (#D49A35)",
+    "scene": "A fallen dark silhouette resting at the edge of an obsidian horizon where a dramatic shattered pattern of silver light fades into a crisp brilliant golden-topaz dawn breaking across the sky—final ending, rock bottom, and the inevitable arrival of a new dawn."
+  },
+  {
+    "id": "swords_page",
+    "numeral": "PAGE",
+    "titleEn": "Page of Swords",
+    "gems": "White Diamond (#C4C8D0) and Aquamarine (#3A9AA3)",
+    "scene": "An alert agile youth silhouette in diamond and crisp aquamarine stained glass poised atop a windswept obsidian ridge, holding a raised silver blade while geometric wind-swirls and soaring falcon silhouettes circle above—sharp intellect, vigilance, and restless curiosity."
+  },
+  {
+    "id": "swords_knight",
+    "numeral": "KNIGHT",
+    "titleEn": "Knight of Swords",
+    "gems": "White Diamond (#C4C8D0) and Sapphire (#2456A6)",
+    "scene": "A fierce razor-sleek knight silhouette in white-diamond and sapphire stained glass charging like a thunderbolt atop a wind-carved winged steed silhouette, blade pointed forward through slicing geometric gales—decisive speed, fierce conviction, and fearless intellect."
+  },
+  {
+    "id": "swords_queen",
+    "numeral": "QUEEN",
+    "titleEn": "Queen of Swords",
+    "gems": "White Diamond (#C4C8D0) and Sapphire (#2456A6)",
+    "scene": "A sovereign poised queen silhouette in icy white-diamond and sapphire stained glass seated on a lofty cloud-piercing obsidian throne, holding a crisp vertical silver blade with one hand extended in clear discernment beneath a soaring geometric hawk—clarity, honesty, and sharp independence."
+  },
+  {
+    "id": "swords_king",
+    "numeral": "KING",
+    "titleEn": "King of Swords",
+    "gems": "Sapphire (#2456A6) and White Diamond (#C4C8D0)",
+    "scene": "An austere authoritative king silhouette in deep royal sapphire and diamond stained glass enthroned against crisp symmetrical temple arches, holding a straight gleaming sword of law and intellect crowned by subtle butterfly-and-star geometry—objective truth, authority, and strategic brilliance."
+  },
+  {
+    "id": "pentacles_01",
+    "numeral": "I",
+    "titleEn": "Ace of Pentacles",
+    "gems": "Emerald (#16765B) and Topaz (#D49A35)",
+    "scene": "A single monumental ancient-gold sacred pentacle medallion inlaid with glowing emerald and topaz stained glass floating above a lush geometric temple garden pathway framed by a golden archway—tangible prosperity, grounded seed, and material manifestation."
+  },
+  {
+    "id": "pentacles_02",
+    "numeral": "II",
+    "titleEn": "Two of Pentacles",
+    "gems": "Emerald (#16765B) and Aquamarine (#3A9AA3)",
+    "scene": "A nimble balanced dancer silhouette in emerald and aquamarine stained glass gracefully weaving a luminous golden figure-eight ribbon holding two glowing celestial orbs in effortless equilibrium above stylized geometric waves—adaptability, rhythm, and skillful juggling."
+  },
+  {
+    "id": "pentacles_03",
+    "numeral": "III",
+    "titleEn": "Three of Pentacles",
+    "gems": "Topaz (#D49A35) and Emerald (#16765B)",
+    "scene": "A master artisan silhouette in warm topaz and emerald stained glass carving luminous sacred geometry into a grand gothic obsidian temple arch, flanked by subtle golden architectural compass lines and glowing keystone medallions—craftsmanship, mastery, and collaborative building."
+  },
+  {
+    "id": "pentacles_04",
+    "numeral": "IV",
+    "titleEn": "Four of Pentacles",
+    "gems": "Garnet (#753C28) and Topaz (#D49A35)",
+    "scene": "A rigid crowned silhouette in heavy garnet and dark gold stained glass seated tightly within an enclosed geometric vault, clutching a single glowing golden medallion protectively to their chest—security, tight control, and reluctance to let go."
+  },
+  {
+    "id": "pentacles_05",
+    "numeral": "V",
+    "titleEn": "Five of Pentacles",
+    "gems": "Sapphire (#2456A6) and Topaz (#D49A35)",
+    "scene": "Two weary cloaked wanderer silhouettes in cold midnight sapphire walking through falling silver geometric frost outside a towering illuminated golden-topaz sanctuary stained-glass window—hardship, feeling left out in the cold, yet refuge glowing just beside them."
+  },
+  {
+    "id": "pentacles_06",
+    "numeral": "VI",
+    "titleEn": "Six of Pentacles",
+    "gems": "Emerald (#16765B) and Topaz (#D49A35)",
+    "scene": "A benevolent robed figure silhouette in emerald and royal gold holding a perfectly balanced golden scale in one hand while pouring shimmering golden droplets of light from the other into upturned cupped hands below—generosity, fair exchange, and shared abundance."
+  },
+  {
+    "id": "pentacles_07",
+    "numeral": "VII",
+    "titleEn": "Seven of Pentacles",
+    "gems": "Emerald (#16765B) and Topaz (#D49A35)",
+    "scene": "A patient cultivator silhouette in deep emerald and warm topaz stained glass resting thoughtfully beside a towering sacred golden vine heavy with slowly ripening luminous crystal fruits—patience, long-term investment, and quiet evaluation."
+  },
+  {
+    "id": "pentacles_08",
+    "numeral": "VIII",
+    "titleEn": "Eight of Pentacles",
+    "gems": "Topaz (#D49A35) and Garnet (#753C28)",
+    "scene": "A deeply focused goldsmith silhouette in topaz and bronze-garnet stained glass bent over an obsidian anvil, delicately engraving a radiant sacred geometric medallion with sparkling golden filings floating in the air—dedication, diligence, and perfecting one's craft."
+  },
+  {
+    "id": "pentacles_09",
+    "numeral": "IX",
+    "titleEn": "Nine of Pentacles",
+    "gems": "Emerald (#16765B) and Topaz (#D49A35)",
+    "scene": "A serene aristocratic silhouette in lush emerald and topaz stained glass standing amid an opulent sacred vineyard of golden filigree vines, a regal golden-hooded falcon silhouette perched gracefully on one raised wrist—self-sufficiency, refined luxury, and earned independence."
+  },
+  {
+    "id": "pentacles_10",
+    "numeral": "X",
+    "titleEn": "Ten of Pentacles",
+    "gems": "Emerald (#16765B) and Topaz (#D49A35)",
+    "scene": "A grand ancestral obsidian-and-gold temple archway enclosing a luminous Tree of Life sacred-geometry mandala glowing in emerald and topaz stained glass, guarded by two loyal silver-gold hound silhouettes—lasting legacy, generational wealth, and enduring sanctuary."
+  },
+  {
+    "id": "pentacles_page",
+    "numeral": "PAGE",
+    "titleEn": "Page of Pentacles",
+    "gems": "Emerald (#16765B) and Topaz (#D49A35)",
+    "scene": "A studious grounded youth silhouette in emerald and bright topaz stained glass standing in a sprouting geometric meadow, cradling a hovering radiant golden pentacle between both palms with quiet concentration—new opportunity, practical learning, and steady ambition."
+  },
+  {
+    "id": "pentacles_knight",
+    "numeral": "KNIGHT",
+    "titleEn": "Knight of Pentacles",
+    "gems": "Emerald (#16765B) and Garnet (#753C28)",
+    "scene": "A steadfast heavily armored knight silhouette in deep emerald and bronze-garnet stained glass seated unwaveringly atop a powerful obsidian-and-gold draft steed silhouette before geometric furrowed fields, holding a luminous golden pentacle—reliability, patience, and methodical progress."
+  },
+  {
+    "id": "pentacles_queen",
+    "numeral": "QUEEN",
+    "titleEn": "Queen of Pentacles",
+    "gems": "Emerald (#16765B) and Topaz (#D49A35)",
+    "scene": "A nurturing crowned queen silhouette in rich emerald and warm topaz stained glass enthroned inside an abundant floral filigree sanctuary, cradling a glowing golden medallion in her lap while a delicate white-gold hare silhouette rests near her feet—warmth, practicality, and grounded abundance."
+  },
+  {
+    "id": "pentacles_king",
+    "numeral": "KING",
+    "titleEn": "King of Pentacles",
+    "gems": "Emerald (#16765B) and Topaz (#D49A35)",
+    "scene": "A prosperous sovereign silhouette in deep emerald and royal gold stained glass seated upon a bull-crested obsidian throne entwined with gilded grapevines, holding a radiant pentacle medallion and heavy scepter—material mastery, enduring wealth, and generous stewardship."
+  }
+]
