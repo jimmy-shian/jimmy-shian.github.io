@@ -1,4 +1,3 @@
-// 塔羅牌資料
 const tarotCards = {
     major: [
         { name: 'Fool_I', meaning: '新的冒險、自由、無限可能' },
@@ -25,7 +24,6 @@ const tarotCards = {
         { name: 'World', meaning: '完成、圓滿、成就' }
     ],
     minor: [
-        // 權杖
         { name: 'Wand_1', meaning: '新計畫、動力、開始' },
         { name: 'Wand_2', meaning: '規劃、遠見、選擇' },
         { name: 'Wand_3', meaning: '拓展、合作、前進' },
@@ -40,7 +38,6 @@ const tarotCards = {
         { name: 'Wand_Knight', meaning: '衝勁、行動、變動' },
         { name: 'Wand_Queen', meaning: '自信、獨立、魅力' },
         { name: 'Wand_King', meaning: '領導、遠見、權威' },
-        // 聖杯
         { name: 'Cup_1', meaning: '新感情、靈感、喜悅' },
         { name: 'Cup_2', meaning: '夥伴、結合、吸引' },
         { name: 'Cup_3', meaning: '友誼、慶祝、社交' },
@@ -55,7 +52,6 @@ const tarotCards = {
         { name: 'Cup_Knight', meaning: '追求、邀請、理想' },
         { name: 'Cup_Queen', meaning: '體貼、直覺、溫柔' },
         { name: 'Cup_King', meaning: '成熟、智慧、情感平衡' },
-        // 寶劍
         { name: 'Sword_1', meaning: '新想法、決心、真理' },
         { name: 'Sword_2', meaning: '抉擇、平衡、猶豫' },
         { name: 'Sword_3', meaning: '心碎、分離、療癒' },
@@ -70,7 +66,6 @@ const tarotCards = {
         { name: 'Sword_Knight', meaning: '果斷、行動、衝動' },
         { name: 'Sword_Queen', meaning: '理性、獨立、誠實' },
         { name: 'Sword_King', meaning: '權威、邏輯、公正' },
-        // 錢幣
         { name: 'Pentacle_1', meaning: '新機會、財富、實現' },
         { name: 'Pentacle_2', meaning: '平衡、適應、調整' },
         { name: 'Pentacle_3', meaning: '合作、技能、成長' },
@@ -113,30 +108,17 @@ function getCardDisplayName(name) {
         'Judgement_XXI': '審判 (Judgement)',
         'World': '世界 (The World)'
     };
-    if (majorMap[name]) {
-        return majorMap[name];
-    }
-    
+    if (majorMap[name]) return majorMap[name];
+
     const parts = name.split('_');
     const suit = parts[0];
     const rank = parts[1];
-    
-    let suitZh = '';
-    let suitEn = '';
-    if (suit === 'Wand') {
-        suitZh = '權杖';
-        suitEn = 'Wands';
-    } else if (suit === 'Cup') {
-        suitZh = '聖杯';
-        suitEn = 'Cups';
-    } else if (suit === 'Sword') {
-        suitZh = '寶劍';
-        suitEn = 'Swords';
-    } else if (suit === 'Pentacle') {
-        suitZh = '錢幣';
-        suitEn = 'Pentacles';
-    }
-    
+    const suitMap = {
+        Wand: { zh: '權杖', en: 'Wands' },
+        Cup: { zh: '聖杯', en: 'Cups' },
+        Sword: { zh: '寶劍', en: 'Swords' },
+        Pentacle: { zh: '錢幣', en: 'Pentacles' }
+    };
     const rankMap = {
         '1': { zh: '一', en: 'Ace' },
         '2': { zh: '二', en: 'Two' },
@@ -148,18 +130,14 @@ function getCardDisplayName(name) {
         '8': { zh: '八', en: 'Eight' },
         '9': { zh: '九', en: 'Nine' },
         '10': { zh: '十', en: 'Ten' },
-        'Page': { zh: '侍者', en: 'Page' },
-        'Knight': { zh: '騎士', en: 'Knight' },
-        'Queen': { zh: '皇后', en: 'Queen' },
-        'King': { zh: '國王', en: 'King' }
+        Page: { zh: '侍者', en: 'Page' },
+        Knight: { zh: '騎士', en: 'Knight' },
+        Queen: { zh: '皇后', en: 'Queen' },
+        King: { zh: '國王', en: 'King' }
     };
-    
-    if (rankMap[rank]) {
-        const isCourt = ['Page', 'Knight', 'Queen', 'King'].includes(rank);
-        const enName = isCourt ? `${rankMap[rank].en} of ${suitEn}` : `${rankMap[rank].en} of ${suitEn}`;
-        return `${suitZh}${rankMap[rank].zh} (${enName})`;
+    if (suitMap[suit] && rankMap[rank]) {
+        return `${suitMap[suit].zh}${rankMap[rank].zh} (${rankMap[rank].en} of ${suitMap[suit].en})`;
     }
-    
     return name;
 }
 
@@ -175,174 +153,371 @@ function getCardId(rawName) {
         'World': 'major_21'
     };
     if (majorMap[rawName]) return majorMap[rawName];
-
     if (rawName.includes('_')) {
         const [suit, rank] = rawName.split('_');
         const suitPrefix = {
-            'Wand': 'wands', 'Cup': 'cups', 'Sword': 'swords', 'Pentacle': 'pentacles'
+            Wand: 'wands', Cup: 'cups', Sword: 'swords', Pentacle: 'pentacles'
         }[suit] || suit.toLowerCase();
-        
-        let rankStr = rank.toLowerCase();
-        if (!isNaN(parseInt(rank))) {
-            rankStr = parseInt(rank).toString().padStart(2, '0');
-        }
+        const rankStr = !isNaN(parseInt(rank, 10))
+            ? parseInt(rank, 10).toString().padStart(2, '0')
+            : rank.toLowerCase();
         return `${suitPrefix}_${rankStr}`;
     }
     return rawName.toLowerCase();
 }
 
-// 初始化頁面
+function createFoilLayers() {
+    const frag = document.createDocumentFragment();
+    ['foil-prism', 'foil-metal', 'foil-glare', 'foil-rim'].forEach(cls => {
+        const span = document.createElement('span');
+        span.className = `foil-layer ${cls}`;
+        frag.appendChild(span);
+    });
+    return frag;
+}
+
+function applyFoilVars(el, nx, ny, maxTiltX, maxTiltY, active) {
+    const clampedX = Math.max(0, Math.min(1, nx));
+    const clampedY = Math.max(0, Math.min(1, ny));
+    const dx = clampedX - 0.5;
+    const dy = clampedY - 0.5;
+    const hyp = Math.min(1, Math.hypot(dx, dy) * 2);
+    const rx = -dy * maxTiltX * 2;
+    const ry = dx * maxTiltY * 2;
+    const angle = 105 + dx * 48 - dy * 28;
+    el.style.setProperty('--rx', `${rx.toFixed(2)}deg`);
+    el.style.setProperty('--ry', `${ry.toFixed(2)}deg`);
+    el.style.setProperty('--mx', `${(clampedX * 100).toFixed(2)}%`);
+    el.style.setProperty('--my', `${(clampedY * 100).toFixed(2)}%`);
+    el.style.setProperty('--angle', `${angle.toFixed(1)}deg`);
+    el.style.setProperty('--hyp', hyp.toFixed(3));
+    el.style.setProperty('--active', active.toFixed(3));
+    el.style.setProperty('--sx', `${(-dx * 34).toFixed(1)}px`);
+    el.style.setProperty('--sy', `${(20 - dy * 22).toFixed(1)}px`);
+}
+
+function getCardImageUrl(id, isV2, fullSize) {
+    if (isV2) {
+        return fullSize
+            ? `../../images/tarot/v2/${id}.webp`
+            : `../../images/tarot/v2/thumb/${id}.webp`;
+    }
+    return `../../images/tarot/web/${id}.webp`;
+}
+
 document.addEventListener('DOMContentLoaded', () => {
-    const gridMajor = document.getElementById('grid-major');
-    const gridWands = document.getElementById('grid-wands');
-    const gridCups = document.getElementById('grid-cups');
-    const gridSwords = document.getElementById('grid-swords');
-    const gridPentacles = document.getElementById('grid-pentacles');
+    const gridMap = {
+        major: document.getElementById('grid-major'),
+        Wand: document.getElementById('grid-wands'),
+        Cup: document.getElementById('grid-cups'),
+        Sword: document.getElementById('grid-swords'),
+        Pentacle: document.getElementById('grid-pentacles')
+    };
+
+    const edition = document.getElementById('edition');
+    const dropdown = document.getElementById('edition-dropdown');
+    const toggle = document.getElementById('edition-toggle');
+    const currentLabel = document.getElementById('edition-current');
+    const menuItems = Array.from(document.querySelectorAll('#edition-menu li'));
 
     const modal = document.getElementById('card-modal');
-    const closeBtn = document.querySelector('.close');
+    const closeBtn = modal.querySelector('.close');
+    const inspectCard = document.getElementById('inspect-card');
+    const inspectFront = document.getElementById('inspect-front');
+    const inspectBack = document.getElementById('inspect-back');
+    const modalBadge = document.getElementById('modal-edition-badge');
     const cardName = document.getElementById('card-name');
     const cardMeaning = document.getElementById('card-meaning');
-    let flippedCard = null;
 
-    // 生成所有塔羅牌
+    const tiltAllowed = window.matchMedia('(prefers-reduced-motion: no-preference)');
+    const hoverFine = window.matchMedia('(hover: hover) and (pointer: fine)');
+
+    let rafId = null;
+    let pointerActive = false;
+    let targetX = 0.5;
+    let targetY = 0.5;
+    let curX = 0.5;
+    let curY = 0.5;
+    let curActive = 0;
+    let lastTime = 0;
+
+    function isV2() {
+        return edition.value === '2';
+    }
+
+    function openModal(card, cardId) {
+        const foil = isV2();
+        cardName.textContent = getCardDisplayName(card.name);
+        cardMeaning.textContent = card.meaning;
+        modalBadge.textContent = foil ? '第二版 · 黑漆螺鈿' : '第一版 · 原版';
+        inspectFront.style.backgroundImage = `url("${getCardImageUrl(cardId, foil, true)}")`;
+        inspectBack.style.backgroundImage = `url("${getCardImageUrl('card_back', foil, true)}")`;
+        inspectCard.classList.remove('is-flipped');
+        pointerActive = false;
+        targetX = 0.5;
+        targetY = 0.5;
+        curX = 0.5;
+        curY = 0.5;
+        curActive = 0;
+        applyFoilVars(inspectCard, 0.5, 0.5, 0, 0, 0);
+        modal.classList.add('is-open');
+        document.body.style.overflow = 'hidden';
+    }
+
+    function closeModal() {
+        modal.classList.remove('is-open');
+        document.body.style.overflow = '';
+        pointerActive = false;
+        if (rafId !== null) {
+            cancelAnimationFrame(rafId);
+            rafId = null;
+        }
+    }
+
+    function startInspectLoop() {
+        if (rafId !== null) return;
+        lastTime = performance.now();
+        function tick(now) {
+            if (!modal.classList.contains('is-open')) {
+                rafId = null;
+                return;
+            }
+            if (!tiltAllowed.matches) {
+                applyFoilVars(inspectCard, 0.5, 0.5, 0, 0, 0);
+                rafId = null;
+                return;
+            }
+            const destActive = pointerActive ? 1 : 0;
+            if (!pointerActive) {
+                targetX = 0.5;
+                targetY = 0.5;
+            }
+            const dt = Math.min(0.05, (now - lastTime) / 1000);
+            lastTime = now;
+            const ease = 1 - Math.exp(-dt * (pointerActive ? 14 : 9));
+            curX += (targetX - curX) * ease;
+            curY += (targetY - curY) * ease;
+            curActive += (destActive - curActive) * ease;
+
+            const settled = !pointerActive
+                && Math.abs(curX - 0.5) < 0.002
+                && Math.abs(curY - 0.5) < 0.002
+                && curActive < 0.005;
+            if (settled) {
+                curX = 0.5;
+                curY = 0.5;
+                curActive = 0;
+                applyFoilVars(inspectCard, 0.5, 0.5, 0, 0, 0);
+                rafId = null;
+                return;
+            }
+
+            applyFoilVars(inspectCard, curX, curY, 12 * curActive, 14 * curActive, curActive);
+            rafId = requestAnimationFrame(tick);
+        }
+        rafId = requestAnimationFrame(tick);
+    }
+
+    function updateInspectPointer(clientX, clientY) {
+        const box = inspectCard.getBoundingClientRect();
+        if (!box.width || !box.height) return;
+        pointerActive = true;
+        targetX = Math.max(0, Math.min(1, (clientX - box.left) / box.width));
+        targetY = Math.max(0, Math.min(1, (clientY - box.top) / box.height));
+        startInspectLoop();
+    }
+
+    function releaseInspectPointer() {
+        pointerActive = false;
+        startInspectLoop();
+    }
+
+    let movedDuringPointer = false;
+    inspectCard.addEventListener('pointermove', e => {
+        if (!tiltAllowed.matches) return;
+        updateInspectPointer(e.clientX, e.clientY);
+        if (e.buttons > 0 || e.pointerType === 'touch') movedDuringPointer = true;
+    });
+    inspectCard.addEventListener('pointerdown', e => {
+        movedDuringPointer = false;
+        if (e.pointerType === 'touch') updateInspectPointer(e.clientX, e.clientY);
+    });
+    inspectCard.addEventListener('pointerup', e => {
+        if (e.pointerType === 'touch') releaseInspectPointer();
+    });
+    inspectCard.addEventListener('pointercancel', releaseInspectPointer);
+    inspectCard.addEventListener('pointerleave', releaseInspectPointer);
+    inspectCard.addEventListener('click', () => {
+        if (movedDuringPointer) {
+            movedDuringPointer = false;
+            return;
+        }
+        inspectCard.classList.toggle('is-flipped');
+    });
+    inspectCard.addEventListener('keydown', e => {
+        if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            inspectCard.classList.toggle('is-flipped');
+        }
+    });
+
     const allCards = [...tarotCards.major, ...tarotCards.minor];
     allCards.forEach(card => {
         const cardElement = document.createElement('div');
         cardElement.className = 'tarot-card';
-        
+
         const cardInner = document.createElement('div');
         cardInner.className = 'card-inner';
-        
+
         const cardFront = document.createElement('div');
         cardFront.className = 'card-front';
-        
         const cardId = getCardId(card.name);
-        cardFront.style.backgroundImage = `url('../../images/tarot/web/${cardId}.webp')`;
-        cardFront.style.backgroundSize = 'cover';
-        cardFront.style.backgroundRepeat = 'no-repeat';
-        cardFront.style.backgroundPosition = 'center';
-        
-        const cardBack = document.createElement('div');
-        cardBack.className = 'card-back';
-        
-        const cardBackContent = document.createElement('div');
-        cardBackContent.style.padding = '15px';
-        cardBackContent.textContent = card.meaning;
-        cardBack.appendChild(cardBackContent);
-        
+        cardFront.dataset.id = cardId;
+        cardFront.appendChild(createFoilLayers());
+
         cardInner.appendChild(cardFront);
-        cardInner.appendChild(cardBack);
         cardElement.appendChild(cardInner);
-        
-        // 加上卡牌小標
+
         const cardTitleLabel = document.createElement('div');
         cardTitleLabel.className = 'card-title-label';
-        
         const cardNameText = document.createElement('div');
         cardNameText.className = 'card-name-text';
         cardNameText.textContent = getCardDisplayName(card.name);
-        
         const cardMeaningText = document.createElement('div');
         cardMeaningText.className = 'card-meaning-text';
         cardMeaningText.textContent = card.meaning;
-        
         cardTitleLabel.appendChild(cardNameText);
         cardTitleLabel.appendChild(cardMeaningText);
         cardElement.appendChild(cardTitleLabel);
-        
-        cardElement.addEventListener('click', (e) => {
-            const isMobile = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
-        
-            if (isMobile) {
-                e.stopPropagation(); // 防止冒泡
-        
-                // 如果已經翻了某張卡，而且是這張卡，再次點擊時翻回來
-                if (flippedCard && flippedCard === cardInner) {
-                    cardInner.classList.remove('is-flipped');
-                    flippedCard = null;
-                } else {
-                    // 若已有其他牌翻開，先把那張翻回來
-                    if (flippedCard) {
-                        flippedCard.classList.remove('is-flipped');
-                    }
-                    // 翻新的一張牌
-                    cardInner.classList.add('is-flipped');
-                    flippedCard = cardInner;
-                }
-            } else {
-                // 桌面顯示 modal
-                cardName.textContent = getCardDisplayName(card.name);
-                cardMeaning.textContent = card.meaning;
-                modal.style.display = 'block';
-            }
+
+        cardElement.addEventListener('pointermove', e => {
+            if (!hoverFine.matches || !tiltAllowed.matches || e.pointerType === 'touch') return;
+            const box = cardInner.getBoundingClientRect();
+            const nx = (e.clientX - box.left) / box.width;
+            const ny = (e.clientY - box.top) / box.height;
+            applyFoilVars(cardInner, nx, ny, 7, 8, 1);
         });
-        
-        // 判斷分發到哪一個 grid 容器
-        let targetGrid = gridMajor;
-        if (card.name.startsWith('Wand')) {
-            targetGrid = gridWands;
-        } else if (card.name.startsWith('Cup')) {
-            targetGrid = gridCups;
-        } else if (card.name.startsWith('Sword')) {
-            targetGrid = gridSwords;
-        } else if (card.name.startsWith('Pentacle')) {
-            targetGrid = gridPentacles;
+        cardElement.addEventListener('pointerleave', () => {
+            applyFoilVars(cardInner, 0.5, 0.5, 0, 0, 0);
+        });
+        cardElement.addEventListener('click', () => {
+            openModal(card, cardId);
+        });
+
+        let targetGrid = gridMap.major;
+        if (card.name.startsWith('Wand')) targetGrid = gridMap.Wand;
+        else if (card.name.startsWith('Cup')) targetGrid = gridMap.Cup;
+        else if (card.name.startsWith('Sword')) targetGrid = gridMap.Sword;
+        else if (card.name.startsWith('Pentacle')) targetGrid = gridMap.Pentacle;
+        if (targetGrid) targetGrid.appendChild(cardElement);
+    });
+
+    function syncDropdownUI() {
+        const val = edition.value;
+        menuItems.forEach(item => {
+            const active = item.dataset.value === val;
+            item.setAttribute('aria-selected', String(active));
+            if (active) currentLabel.textContent = item.textContent;
+        });
+    }
+
+    function setDropdownOpen(open) {
+        dropdown.classList.toggle('open', open);
+        toggle.setAttribute('aria-expanded', String(open));
+    }
+
+    function displayDeck() {
+        const foil = isV2();
+        document.body.classList.toggle('foil', foil);
+        syncDropdownUI();
+        document.querySelectorAll('.card-front').forEach(face => {
+            const url = getCardImageUrl(face.dataset.id, foil, false);
+            face.style.backgroundImage = `url("${url}")`;
+        });
+    }
+
+    function selectEdition(val) {
+        if (edition.value !== val) {
+            edition.value = val;
+            edition.dispatchEvent(new Event('change'));
         }
-        
-        if (targetGrid) {
-            targetGrid.appendChild(cardElement);
+        setDropdownOpen(false);
+        toggle.focus();
+    }
+
+    try {
+        if (localStorage.getItem('tarot-gallery-version') === '1') {
+            edition.value = '1';
+        }
+    } catch {}
+
+    edition.addEventListener('change', () => {
+        displayDeck();
+        try { localStorage.setItem('tarot-gallery-version', edition.value); } catch {}
+    });
+
+    toggle.addEventListener('click', e => {
+        e.stopPropagation();
+        setDropdownOpen(!dropdown.classList.contains('open'));
+    });
+
+    toggle.addEventListener('keydown', e => {
+        if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+            e.preventDefault();
+            setDropdownOpen(true);
+            const first = menuItems.find(i => i.getAttribute('aria-selected') === 'true') || menuItems[0];
+            first.focus();
+        } else if (e.key === 'Escape') {
+            setDropdownOpen(false);
         }
     });
 
-    // 分類過濾切換功能
+    menuItems.forEach((item, idx) => {
+        item.addEventListener('click', e => {
+            e.stopPropagation();
+            selectEdition(item.dataset.value);
+        });
+        item.addEventListener('keydown', e => {
+            if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                selectEdition(item.dataset.value);
+            } else if (e.key === 'Escape') {
+                setDropdownOpen(false);
+                toggle.focus();
+            } else if (e.key === 'ArrowDown') {
+                e.preventDefault();
+                menuItems[(idx + 1) % menuItems.length].focus();
+            } else if (e.key === 'ArrowUp') {
+                e.preventDefault();
+                menuItems[(idx - 1 + menuItems.length) % menuItems.length].focus();
+            }
+        });
+    });
+
+    document.addEventListener('click', e => {
+        if (!dropdown.contains(e.target)) setDropdownOpen(false);
+    });
+
+    displayDeck();
+
     const categoryButtons = document.querySelectorAll('.category-btn');
     const sections = document.querySelectorAll('.tarot-section');
-
     categoryButtons.forEach(btn => {
         btn.addEventListener('click', () => {
-            // 更新 active class
             categoryButtons.forEach(b => b.classList.remove('active'));
             btn.classList.add('active');
-
             const category = btn.getAttribute('data-category');
-
             sections.forEach(sec => {
-                if (category === 'all') {
-                    sec.style.display = 'block';
-                } else if (category === 'major' && sec.id === 'sec-major') {
-                    sec.style.display = 'block';
-                } else if (category === 'wands' && sec.id === 'sec-wands') {
-                    sec.style.display = 'block';
-                } else if (category === 'cups' && sec.id === 'sec-cups') {
-                    sec.style.display = 'block';
-                } else if (category === 'swords' && sec.id === 'sec-swords') {
-                    sec.style.display = 'block';
-                } else if (category === 'pentacles' && sec.id === 'sec-pentacles') {
-                    sec.style.display = 'block';
-                } else {
-                    sec.style.display = 'none';
-                }
+                sec.style.display = (category === 'all' || sec.id === `sec-${category}`) ? 'block' : 'none';
             });
         });
     });
 
-    // Modal 關閉功能
-    closeBtn.addEventListener('click', () => {
-        modal.style.display = 'none';
+    closeBtn.addEventListener('click', closeModal);
+    modal.addEventListener('click', e => {
+        if (e.target === modal) closeModal();
     });
-
-    window.addEventListener('click', (event) => {
-        // 點擊 modal 背景時關閉 modal（桌機用）
-        if (event.target === modal) {
-            modal.style.display = 'none';
-        }
-
-        // 手機裝置點空白區，讓翻牌恢復原狀
-        const isMobile = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
-        if (isMobile && flippedCard) {
-            flippedCard.classList.remove('is-flipped');
-            flippedCard = null;
-        }
+    document.addEventListener('keydown', e => {
+        if (e.key === 'Escape' && modal.classList.contains('is-open')) closeModal();
     });
 });
