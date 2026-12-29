@@ -89,7 +89,7 @@
 }
 
 .card-front {
-    background-image: url('../../images/tarot/web/card_back.webp');
+    background-image: url('../../images/tarot/v2/thumb/card_back.webp');
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center;

@@ -446,16 +446,16 @@ with open('tarot/tarot-meanings.json', 'w', encoding='utf-8') as f:
 # 3. 寫入 tarot-assets.json
 assets_dict = {
     "card_back": {
-        "web": "images/tarot/web/card_back.webp",
-        "thumb": "images/tarot/thumb/card_back.webp"
+        "web": "images/tarot/v2/card_back.webp",
+        "thumb": "images/tarot/v2/thumb/card_back.webp"
     },
     "cards": {}
 }
 for c in CARDS:
     cid = c["id"]
     assets_dict["cards"][cid] = {
-        "web": f"images/tarot/web/{cid}.webp",
-        "thumb": f"images/tarot/thumb/{cid}.webp"
+        "web": f"images/tarot/v2/{cid}.webp",
+        "thumb": f"images/tarot/v2/thumb/{cid}.webp"
     }
 with open('tarot/tarot-assets.json', 'w', encoding='utf-8') as f:
     json.dump(assets_dict, f, ensure_ascii=False, indent=2)

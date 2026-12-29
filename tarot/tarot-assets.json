@@ -1,320 +1,320 @@
 {
   "card_back": {
-    "web": "images/tarot/web/card_back.webp",
-    "thumb": "images/tarot/thumb/card_back.webp"
+    "web": "images/tarot/v2/card_back.webp",
+    "thumb": "images/tarot/v2/thumb/card_back.webp"
   },
   "cards": {
     "major_00": {
-      "web": "images/tarot/web/major_00.webp",
-      "thumb": "images/tarot/thumb/major_00.webp"
+      "web": "images/tarot/v2/major_00.webp",
+      "thumb": "images/tarot/v2/thumb/major_00.webp"
     },
     "major_01": {
-      "web": "images/tarot/web/major_01.webp",
-      "thumb": "images/tarot/thumb/major_01.webp"
+      "web": "images/tarot/v2/major_01.webp",
+      "thumb": "images/tarot/v2/thumb/major_01.webp"
     },
     "major_02": {
-      "web": "images/tarot/web/major_02.webp",
-      "thumb": "images/tarot/thumb/major_02.webp"
+      "web": "images/tarot/v2/major_02.webp",
+      "thumb": "images/tarot/v2/thumb/major_02.webp"
     },
     "major_03": {
-      "web": "images/tarot/web/major_03.webp",
-      "thumb": "images/tarot/thumb/major_03.webp"
+      "web": "images/tarot/v2/major_03.webp",
+      "thumb": "images/tarot/v2/thumb/major_03.webp"
     },
     "major_04": {
-      "web": "images/tarot/web/major_04.webp",
-      "thumb": "images/tarot/thumb/major_04.webp"
+      "web": "images/tarot/v2/major_04.webp",
+      "thumb": "images/tarot/v2/thumb/major_04.webp"
     },
     "major_05": {
-      "web": "images/tarot/web/major_05.webp",
-      "thumb": "images/tarot/thumb/major_05.webp"
+      "web": "images/tarot/v2/major_05.webp",
+      "thumb": "images/tarot/v2/thumb/major_05.webp"
     },
     "major_06": {
-      "web": "images/tarot/web/major_06.webp",
-      "thumb": "images/tarot/thumb/major_06.webp"
+      "web": "images/tarot/v2/major_06.webp",
+      "thumb": "images/tarot/v2/thumb/major_06.webp"
     },
     "major_07": {
-      "web": "images/tarot/web/major_07.webp",
-      "thumb": "images/tarot/thumb/major_07.webp"
+      "web": "images/tarot/v2/major_07.webp",
+      "thumb": "images/tarot/v2/thumb/major_07.webp"
     },
     "major_08": {
-      "web": "images/tarot/web/major_08.webp",
-      "thumb": "images/tarot/thumb/major_08.webp"
+      "web": "images/tarot/v2/major_08.webp",
+      "thumb": "images/tarot/v2/thumb/major_08.webp"
     },
     "major_09": {
-      "web": "images/tarot/web/major_09.webp",
-      "thumb": "images/tarot/thumb/major_09.webp"
+      "web": "images/tarot/v2/major_09.webp",
+      "thumb": "images/tarot/v2/thumb/major_09.webp"
     },
     "major_10": {
-      "web": "images/tarot/web/major_10.webp",
-      "thumb": "images/tarot/thumb/major_10.webp"
+      "web": "images/tarot/v2/major_10.webp",
+      "thumb": "images/tarot/v2/thumb/major_10.webp"
     },
     "major_11": {
-      "web": "images/tarot/web/major_11.webp",
-      "thumb": "images/tarot/thumb/major_11.webp"
+      "web": "images/tarot/v2/major_11.webp",
+      "thumb": "images/tarot/v2/thumb/major_11.webp"
     },
     "major_12": {
-      "web": "images/tarot/web/major_12.webp",
-      "thumb": "images/tarot/thumb/major_12.webp"
+      "web": "images/tarot/v2/major_12.webp",
+      "thumb": "images/tarot/v2/thumb/major_12.webp"
     },
     "major_13": {
-      "web": "images/tarot/web/major_13.webp",
-      "thumb": "images/tarot/thumb/major_13.webp"
+      "web": "images/tarot/v2/major_13.webp",
+      "thumb": "images/tarot/v2/thumb/major_13.webp"
     },
     "major_14": {
-      "web": "images/tarot/web/major_14.webp",
-      "thumb": "images/tarot/thumb/major_14.webp"
+      "web": "images/tarot/v2/major_14.webp",
+      "thumb": "images/tarot/v2/thumb/major_14.webp"
     },
     "major_15": {
-      "web": "images/tarot/web/major_15.webp",
-      "thumb": "images/tarot/thumb/major_15.webp"
+      "web": "images/tarot/v2/major_15.webp",
+      "thumb": "images/tarot/v2/thumb/major_15.webp"
     },
     "major_16": {
-      "web": "images/tarot/web/major_16.webp",
-      "thumb": "images/tarot/thumb/major_16.webp"
+      "web": "images/tarot/v2/major_16.webp",
+      "thumb": "images/tarot/v2/thumb/major_16.webp"
     },
     "major_17": {
-      "web": "images/tarot/web/major_17.webp",
-      "thumb": "images/tarot/thumb/major_17.webp"
+      "web": "images/tarot/v2/major_17.webp",
+      "thumb": "images/tarot/v2/thumb/major_17.webp"
     },
     "major_18": {
-      "web": "images/tarot/web/major_18.webp",
-      "thumb": "images/tarot/thumb/major_18.webp"
+      "web": "images/tarot/v2/major_18.webp",
+      "thumb": "images/tarot/v2/thumb/major_18.webp"
     },
     "major_19": {
-      "web": "images/tarot/web/major_19.webp",
-      "thumb": "images/tarot/thumb/major_19.webp"
+      "web": "images/tarot/v2/major_19.webp",
+      "thumb": "images/tarot/v2/thumb/major_19.webp"
     },
     "major_20": {
-      "web": "images/tarot/web/major_20.webp",
-      "thumb": "images/tarot/thumb/major_20.webp"
+      "web": "images/tarot/v2/major_20.webp",
+      "thumb": "images/tarot/v2/thumb/major_20.webp"
     },
     "major_21": {
-      "web": "images/tarot/web/major_21.webp",
-      "thumb": "images/tarot/thumb/major_21.webp"
+      "web": "images/tarot/v2/major_21.webp",
+      "thumb": "images/tarot/v2/thumb/major_21.webp"
     },
     "wands_01": {
-      "web": "images/tarot/web/wands_01.webp",
-      "thumb": "images/tarot/thumb/wands_01.webp"
+      "web": "images/tarot/v2/wands_01.webp",
+      "thumb": "images/tarot/v2/thumb/wands_01.webp"
     },
     "wands_02": {
-      "web": "images/tarot/web/wands_02.webp",
-      "thumb": "images/tarot/thumb/wands_02.webp"
+      "web": "images/tarot/v2/wands_02.webp",
+      "thumb": "images/tarot/v2/thumb/wands_02.webp"
     },
     "wands_03": {
-      "web": "images/tarot/web/wands_03.webp",
-      "thumb": "images/tarot/thumb/wands_03.webp"
+      "web": "images/tarot/v2/wands_03.webp",
+      "thumb": "images/tarot/v2/thumb/wands_03.webp"
     },
     "wands_04": {
-      "web": "images/tarot/web/wands_04.webp",
-      "thumb": "images/tarot/thumb/wands_04.webp"
+      "web": "images/tarot/v2/wands_04.webp",
+      "thumb": "images/tarot/v2/thumb/wands_04.webp"
     },
     "wands_05": {
-      "web": "images/tarot/web/wands_05.webp",
-      "thumb": "images/tarot/thumb/wands_05.webp"
+      "web": "images/tarot/v2/wands_05.webp",
+      "thumb": "images/tarot/v2/thumb/wands_05.webp"
     },
     "wands_06": {
-      "web": "images/tarot/web/wands_06.webp",
-      "thumb": "images/tarot/thumb/wands_06.webp"
+      "web": "images/tarot/v2/wands_06.webp",
+      "thumb": "images/tarot/v2/thumb/wands_06.webp"
     },
     "wands_07": {
-      "web": "images/tarot/web/wands_07.webp",
-      "thumb": "images/tarot/thumb/wands_07.webp"
+      "web": "images/tarot/v2/wands_07.webp",
+      "thumb": "images/tarot/v2/thumb/wands_07.webp"
     },
     "wands_08": {
-      "web": "images/tarot/web/wands_08.webp",
-      "thumb": "images/tarot/thumb/wands_08.webp"
+      "web": "images/tarot/v2/wands_08.webp",
+      "thumb": "images/tarot/v2/thumb/wands_08.webp"
     },
     "wands_09": {
-      "web": "images/tarot/web/wands_09.webp",
-      "thumb": "images/tarot/thumb/wands_09.webp"
+      "web": "images/tarot/v2/wands_09.webp",
+      "thumb": "images/tarot/v2/thumb/wands_09.webp"
     },
     "wands_10": {
-      "web": "images/tarot/web/wands_10.webp",
-      "thumb": "images/tarot/thumb/wands_10.webp"
+      "web": "images/tarot/v2/wands_10.webp",
+      "thumb": "images/tarot/v2/thumb/wands_10.webp"
     },
     "wands_page": {
-      "web": "images/tarot/web/wands_page.webp",
-      "thumb": "images/tarot/thumb/wands_page.webp"
+      "web": "images/tarot/v2/wands_page.webp",
+      "thumb": "images/tarot/v2/thumb/wands_page.webp"
     },
     "wands_knight": {
-      "web": "images/tarot/web/wands_knight.webp",
-      "thumb": "images/tarot/thumb/wands_knight.webp"
+      "web": "images/tarot/v2/wands_knight.webp",
+      "thumb": "images/tarot/v2/thumb/wands_knight.webp"
     },
     "wands_queen": {
-      "web": "images/tarot/web/wands_queen.webp",
-      "thumb": "images/tarot/thumb/wands_queen.webp"
+      "web": "images/tarot/v2/wands_queen.webp",
+      "thumb": "images/tarot/v2/thumb/wands_queen.webp"
     },
     "wands_king": {
-      "web": "images/tarot/web/wands_king.webp",
-      "thumb": "images/tarot/thumb/wands_king.webp"
+      "web": "images/tarot/v2/wands_king.webp",
+      "thumb": "images/tarot/v2/thumb/wands_king.webp"
     },
     "cups_01": {
-      "web": "images/tarot/web/cups_01.webp",
-      "thumb": "images/tarot/thumb/cups_01.webp"
+      "web": "images/tarot/v2/cups_01.webp",
+      "thumb": "images/tarot/v2/thumb/cups_01.webp"
     },
     "cups_02": {
-      "web": "images/tarot/web/cups_02.webp",
-      "thumb": "images/tarot/thumb/cups_02.webp"
+      "web": "images/tarot/v2/cups_02.webp",
+      "thumb": "images/tarot/v2/thumb/cups_02.webp"
     },
     "cups_03": {
-      "web": "images/tarot/web/cups_03.webp",
-      "thumb": "images/tarot/thumb/cups_03.webp"
+      "web": "images/tarot/v2/cups_03.webp",
+      "thumb": "images/tarot/v2/thumb/cups_03.webp"
     },
     "cups_04": {
-      "web": "images/tarot/web/cups_04.webp",
-      "thumb": "images/tarot/thumb/cups_04.webp"
+      "web": "images/tarot/v2/cups_04.webp",
+      "thumb": "images/tarot/v2/thumb/cups_04.webp"
     },
     "cups_05": {
-      "web": "images/tarot/web/cups_05.webp",
-      "thumb": "images/tarot/thumb/cups_05.webp"
+      "web": "images/tarot/v2/cups_05.webp",
+      "thumb": "images/tarot/v2/thumb/cups_05.webp"
     },
     "cups_06": {
-      "web": "images/tarot/web/cups_06.webp",
-      "thumb": "images/tarot/thumb/cups_06.webp"
+      "web": "images/tarot/v2/cups_06.webp",
+      "thumb": "images/tarot/v2/thumb/cups_06.webp"
     },
     "cups_07": {
-      "web": "images/tarot/web/cups_07.webp",
-      "thumb": "images/tarot/thumb/cups_07.webp"
+      "web": "images/tarot/v2/cups_07.webp",
+      "thumb": "images/tarot/v2/thumb/cups_07.webp"
     },
     "cups_08": {
-      "web": "images/tarot/web/cups_08.webp",
-      "thumb": "images/tarot/thumb/cups_08.webp"
+      "web": "images/tarot/v2/cups_08.webp",
+      "thumb": "images/tarot/v2/thumb/cups_08.webp"
     },
     "cups_09": {
-      "web": "images/tarot/web/cups_09.webp",
-      "thumb": "images/tarot/thumb/cups_09.webp"
+      "web": "images/tarot/v2/cups_09.webp",
+      "thumb": "images/tarot/v2/thumb/cups_09.webp"
     },
     "cups_10": {
-      "web": "images/tarot/web/cups_10.webp",
-      "thumb": "images/tarot/thumb/cups_10.webp"
+      "web": "images/tarot/v2/cups_10.webp",
+      "thumb": "images/tarot/v2/thumb/cups_10.webp"
     },
     "cups_page": {
-      "web": "images/tarot/web/cups_page.webp",
-      "thumb": "images/tarot/thumb/cups_page.webp"
+      "web": "images/tarot/v2/cups_page.webp",
+      "thumb": "images/tarot/v2/thumb/cups_page.webp"
     },
     "cups_knight": {
-      "web": "images/tarot/web/cups_knight.webp",
-      "thumb": "images/tarot/thumb/cups_knight.webp"
+      "web": "images/tarot/v2/cups_knight.webp",
+      "thumb": "images/tarot/v2/thumb/cups_knight.webp"
     },
     "cups_queen": {
-      "web": "images/tarot/web/cups_queen.webp",
-      "thumb": "images/tarot/thumb/cups_queen.webp"
+      "web": "images/tarot/v2/cups_queen.webp",
+      "thumb": "images/tarot/v2/thumb/cups_queen.webp"
     },
     "cups_king": {
-      "web": "images/tarot/web/cups_king.webp",
-      "thumb": "images/tarot/thumb/cups_king.webp"
+      "web": "images/tarot/v2/cups_king.webp",
+      "thumb": "images/tarot/v2/thumb/cups_king.webp"
     },
     "swords_01": {
-      "web": "images/tarot/web/swords_01.webp",
-      "thumb": "images/tarot/thumb/swords_01.webp"
+      "web": "images/tarot/v2/swords_01.webp",
+      "thumb": "images/tarot/v2/thumb/swords_01.webp"
     },
     "swords_02": {
-      "web": "images/tarot/web/swords_02.webp",
-      "thumb": "images/tarot/thumb/swords_02.webp"
+      "web": "images/tarot/v2/swords_02.webp",
+      "thumb": "images/tarot/v2/thumb/swords_02.webp"
     },
     "swords_03": {
-      "web": "images/tarot/web/swords_03.webp",
-      "thumb": "images/tarot/thumb/swords_03.webp"
+      "web": "images/tarot/v2/swords_03.webp",
+      "thumb": "images/tarot/v2/thumb/swords_03.webp"
     },
     "swords_04": {
-      "web": "images/tarot/web/swords_04.webp",
-      "thumb": "images/tarot/thumb/swords_04.webp"
+      "web": "images/tarot/v2/swords_04.webp",
+      "thumb": "images/tarot/v2/thumb/swords_04.webp"
     },
     "swords_05": {
-      "web": "images/tarot/web/swords_05.webp",
-      "thumb": "images/tarot/thumb/swords_05.webp"
+      "web": "images/tarot/v2/swords_05.webp",
+      "thumb": "images/tarot/v2/thumb/swords_05.webp"
     },
     "swords_06": {
-      "web": "images/tarot/web/swords_06.webp",
-      "thumb": "images/tarot/thumb/swords_06.webp"
+      "web": "images/tarot/v2/swords_06.webp",
+      "thumb": "images/tarot/v2/thumb/swords_06.webp"
     },
     "swords_07": {
-      "web": "images/tarot/web/swords_07.webp",
-      "thumb": "images/tarot/thumb/swords_07.webp"
+      "web": "images/tarot/v2/swords_07.webp",
+      "thumb": "images/tarot/v2/thumb/swords_07.webp"
     },
     "swords_08": {
-      "web": "images/tarot/web/swords_08.webp",
-      "thumb": "images/tarot/thumb/swords_08.webp"
+      "web": "images/tarot/v2/swords_08.webp",
+      "thumb": "images/tarot/v2/thumb/swords_08.webp"
     },
     "swords_09": {
-      "web": "images/tarot/web/swords_09.webp",
-      "thumb": "images/tarot/thumb/swords_09.webp"
+      "web": "images/tarot/v2/swords_09.webp",
+      "thumb": "images/tarot/v2/thumb/swords_09.webp"
     },
     "swords_10": {
-      "web": "images/tarot/web/swords_10.webp",
-      "thumb": "images/tarot/thumb/swords_10.webp"
+      "web": "images/tarot/v2/swords_10.webp",
+      "thumb": "images/tarot/v2/thumb/swords_10.webp"
     },
     "swords_page": {
-      "web": "images/tarot/web/swords_page.webp",
-      "thumb": "images/tarot/thumb/swords_page.webp"
+      "web": "images/tarot/v2/swords_page.webp",
+      "thumb": "images/tarot/v2/thumb/swords_page.webp"
     },
     "swords_knight": {
-      "web": "images/tarot/web/swords_knight.webp",
-      "thumb": "images/tarot/thumb/swords_knight.webp"
+      "web": "images/tarot/v2/swords_knight.webp",
+      "thumb": "images/tarot/v2/thumb/swords_knight.webp"
     },
     "swords_queen": {
-      "web": "images/tarot/web/swords_queen.webp",
-      "thumb": "images/tarot/thumb/swords_queen.webp"
+      "web": "images/tarot/v2/swords_queen.webp",
+      "thumb": "images/tarot/v2/thumb/swords_queen.webp"
     },
     "swords_king": {
-      "web": "images/tarot/web/swords_king.webp",
-      "thumb": "images/tarot/thumb/swords_king.webp"
+      "web": "images/tarot/v2/swords_king.webp",
+      "thumb": "images/tarot/v2/thumb/swords_king.webp"
     },
     "pentacles_01": {
-      "web": "images/tarot/web/pentacles_01.webp",
-      "thumb": "images/tarot/thumb/pentacles_01.webp"
+      "web": "images/tarot/v2/pentacles_01.webp",
+      "thumb": "images/tarot/v2/thumb/pentacles_01.webp"
     },
     "pentacles_02": {
-      "web": "images/tarot/web/pentacles_02.webp",
-      "thumb": "images/tarot/thumb/pentacles_02.webp"
+      "web": "images/tarot/v2/pentacles_02.webp",
+      "thumb": "images/tarot/v2/thumb/pentacles_02.webp"
     },
     "pentacles_03": {
-      "web": "images/tarot/web/pentacles_03.webp",
-      "thumb": "images/tarot/thumb/pentacles_03.webp"
+      "web": "images/tarot/v2/pentacles_03.webp",
+      "thumb": "images/tarot/v2/thumb/pentacles_03.webp"
     },
     "pentacles_04": {
-      "web": "images/tarot/web/pentacles_04.webp",
-      "thumb": "images/tarot/thumb/pentacles_04.webp"
+      "web": "images/tarot/v2/pentacles_04.webp",
+      "thumb": "images/tarot/v2/thumb/pentacles_04.webp"
     },
     "pentacles_05": {
-      "web": "images/tarot/web/pentacles_05.webp",
-      "thumb": "images/tarot/thumb/pentacles_05.webp"
+      "web": "images/tarot/v2/pentacles_05.webp",
+      "thumb": "images/tarot/v2/thumb/pentacles_05.webp"
     },
     "pentacles_06": {
-      "web": "images/tarot/web/pentacles_06.webp",
-      "thumb": "images/tarot/thumb/pentacles_06.webp"
+      "web": "images/tarot/v2/pentacles_06.webp",
+      "thumb": "images/tarot/v2/thumb/pentacles_06.webp"
     },
     "pentacles_07": {
-      "web": "images/tarot/web/pentacles_07.webp",
-      "thumb": "images/tarot/thumb/pentacles_07.webp"
+      "web": "images/tarot/v2/pentacles_07.webp",
+      "thumb": "images/tarot/v2/thumb/pentacles_07.webp"
     },
     "pentacles_08": {
-      "web": "images/tarot/web/pentacles_08.webp",
-      "thumb": "images/tarot/thumb/pentacles_08.webp"
+      "web": "images/tarot/v2/pentacles_08.webp",
+      "thumb": "images/tarot/v2/thumb/pentacles_08.webp"
     },
     "pentacles_09": {
-      "web": "images/tarot/web/pentacles_09.webp",
-      "thumb": "images/tarot/thumb/pentacles_09.webp"
+      "web": "images/tarot/v2/pentacles_09.webp",
+      "thumb": "images/tarot/v2/thumb/pentacles_09.webp"
     },
     "pentacles_10": {
-      "web": "images/tarot/web/pentacles_10.webp",
-      "thumb": "images/tarot/thumb/pentacles_10.webp"
+      "web": "images/tarot/v2/pentacles_10.webp",
+      "thumb": "images/tarot/v2/thumb/pentacles_10.webp"
     },
     "pentacles_page": {
-      "web": "images/tarot/web/pentacles_page.webp",
-      "thumb": "images/tarot/thumb/pentacles_page.webp"
+      "web": "images/tarot/v2/pentacles_page.webp",
+      "thumb": "images/tarot/v2/thumb/pentacles_page.webp"
     },
     "pentacles_knight": {
-      "web": "images/tarot/web/pentacles_knight.webp",
-      "thumb": "images/tarot/thumb/pentacles_knight.webp"
+      "web": "images/tarot/v2/pentacles_knight.webp",
+      "thumb": "images/tarot/v2/thumb/pentacles_knight.webp"
     },
     "pentacles_queen": {
-      "web": "images/tarot/web/pentacles_queen.webp",
-      "thumb": "images/tarot/thumb/pentacles_queen.webp"
+      "web": "images/tarot/v2/pentacles_queen.webp",
+      "thumb": "images/tarot/v2/thumb/pentacles_queen.webp"
     },
     "pentacles_king": {
-      "web": "images/tarot/web/pentacles_king.webp",
-      "thumb": "images/tarot/thumb/pentacles_king.webp"
+      "web": "images/tarot/v2/pentacles_king.webp",
+      "thumb": "images/tarot/v2/thumb/pentacles_king.webp"
     }
   }
 }

@@ -85,12 +85,12 @@ def verify():
     
     for c in cards:
         cid = c["id"]
-        if not os.path.exists(f"images/tarot/web/{cid}.webp"):
+        if not os.path.exists(f"images/tarot/v2/{cid}.webp"):
             missing_web.append(cid)
-        if not os.path.exists(f"images/tarot/thumb/{cid}.webp"):
+        if not os.path.exists(f"images/tarot/v2/thumb/{cid}.webp"):
             missing_thumb.append(cid)
 
-    card_back_ok = os.path.exists("images/tarot/web/card_back.webp") and os.path.exists("images/tarot/thumb/card_back.webp")
+    card_back_ok = os.path.exists("images/tarot/v2/card_back.webp") and os.path.exists("images/tarot/v2/thumb/card_back.webp")
     
     print(f"  • 牌卡總數: {len(cards)} 張")
     print(f"  • Web WebP 遺漏: {len(missing_web)}")

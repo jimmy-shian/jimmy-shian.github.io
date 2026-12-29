@@ -138,8 +138,8 @@
       return {
         ...base,
         ...details,
-        imageWeb: asset ? asset.web : `images/tarot/web/${cardId}.webp`,
-        imageThumb: asset ? asset.thumb : `images/tarot/thumb/${cardId}.webp`
+        imageWeb: asset ? asset.web : `images/tarot/v2/${cardId}.webp`,
+        imageThumb: asset ? asset.thumb : `images/tarot/v2/thumb/${cardId}.webp`
       };
     },
 
@@ -171,8 +171,8 @@
         const asset = tarotAssets && tarotAssets.cards ? tarotAssets.cards[c.id] : null;
 
         // 計算圖片相對路徑
-        const webImg = asset ? asset.web : `images/tarot/web/${c.id}.webp`;
-        const thumbImg = asset ? asset.thumb : `images/tarot/thumb/${c.id}.webp`;
+        const webImg = asset ? asset.web : `images/tarot/v2/${c.id}.webp`;
+        const thumbImg = asset ? asset.thumb : `images/tarot/v2/thumb/${c.id}.webp`;
 
         const positionInfo = spreadDef && spreadDef.positions[index]
           ? spreadDef.positions[index]
@@ -207,7 +207,7 @@
       if (tarotAssets && tarotAssets.card_back) {
         return cleanBase + tarotAssets.card_back.web;
       }
-      return `${cleanBase}images/tarot/web/card_back.webp`;
+      return `${cleanBase}images/tarot/v2/card_back.webp`;
     },
 
     /**

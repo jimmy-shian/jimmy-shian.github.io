@@ -310,7 +310,7 @@ function updateSingleCardDisplay(card, index) {
     
     // 設置卡牌圖片 (全部 78 張均有高品質 WebP 圖片)
     const cardId = getCardId(card.name);
-    cardImage.style.backgroundImage = `url('../../images/tarot/web/${cardId}.webp')`;
+    cardImage.style.backgroundImage = `url('../../images/tarot/v2/thumb/${cardId}.webp')`;
     cardImage.style.backgroundSize = 'contain';
     cardImage.style.backgroundPosition = 'center';
     cardImage.style.backgroundRepeat = 'no-repeat';

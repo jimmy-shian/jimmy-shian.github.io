@@ -535,7 +535,7 @@ document.addEventListener('DOMContentLoaded', () => {
         
         if (cardImage) {
             const imgId = getCardImageFileName(card.name);
-            cardImage.style.backgroundImage = `url('../../images/tarot/web/${imgId}.webp')`;
+            cardImage.style.backgroundImage = `url('../../images/tarot/v2/thumb/${imgId}.webp')`;
             cardImage.style.backgroundSize = 'contain';
             cardImage.style.backgroundPosition = 'center';
             cardImage.style.backgroundRepeat = 'no-repeat';
