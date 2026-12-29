@@ -23,6 +23,14 @@ WEB_W, WEB_H = 756, 1134
 THUMB_W, THUMB_H = 250, 375
 SUPERSAMPLE = 2
 
+CARTOUCHE_HALF_W, CARTOUCHE_HALF_H = 316, 50
+INNER_HALF_W = CARTOUCHE_HALF_W - 6
+INNER_HALF_H = CARTOUCHE_HALF_H - 4
+PLATE_Y = 1455
+TITLE_SIZE = 68
+TITLE_PAD_X, TITLE_PAD_Y = 18, 4
+SHADOW_DX, SHADOW_DY = 1, 2
+
 TITANIUM_LIP = (66, 70, 82, 255)
 GOLD_BRIGHT = (244, 224, 174, 255)
 GOLD_MID = (214, 184, 124, 242)
@@ -38,6 +46,17 @@ def load_title_script_font(size):
     if os.path.exists(fp):
         return ImageFont.truetype(fp, size)
     return load_calligraphy_font(size)
+
+
+def fit_title_font(text):
+    max_w = 2 * (INNER_HALF_W - TITLE_PAD_X) - SHADOW_DX
+    max_h = 2 * (INNER_HALF_H - TITLE_PAD_Y) - SHADOW_DY
+    for size in range(TITLE_SIZE, 0, -1):
+        font = load_title_script_font(size)
+        left, top, right, bottom = font.getbbox(text)
+        if right - left <= max_w and bottom - top <= max_h:
+            return font
+    raise ValueError(f"Title does not fit the cartouche: {text!r}")
 
 
 def make_matte_titanium_bg(width, height):
@@ -64,8 +83,7 @@ def make_gold_gradient(width, height):
 
 
 def draw_foil_script(canvas, center_x, center_y, text, font):
-    tmp_draw = ImageDraw.Draw(canvas)
-    bbox = tmp_draw.textbbox((0, 0), text, font=font)
+    bbox = font.getbbox(text)
     tw = bbox[2] - bbox[0]
     th = bbox[3] - bbox[1]
     pad = 18
@@ -78,18 +96,20 @@ def draw_foil_script(canvas, center_x, center_y, text, font):
 
     shadow = Image.new("RGBA", (mw, mh), (0, 0, 0, 0))
     sd = ImageDraw.Draw(shadow)
-    sd.text((tx + 1, ty + 2), text, font=font, fill=(0, 0, 0, 195))
+    sd.text((tx + SHADOW_DX, ty + SHADOW_DY), text, font=font, fill=(0, 0, 0, 195))
     grad = make_gold_gradient(mw, mh)
     foil = Image.new("RGBA", (mw, mh), (0, 0, 0, 0))
     foil.paste(grad, (0, 0), mask)
 
-    px = int(round(center_x - mw / 2))
-    py = int(round(center_y - mh / 2))
-    canvas.alpha_composite(shadow, (px, py))
-    canvas.alpha_composite(foil, (px, py))
+    # Center the rendered ink and shadow together, excluding transparent margins.
+    title = Image.alpha_composite(shadow, foil)
+    left, top, right, bottom = title.getbbox()
+    px = round(center_x - (left + right) / 2)
+    py = round(center_y - (top + bottom) / 2)
+    canvas.alpha_composite(title, (px, py))
 
 
-def concave_rect_points(x0, y0, x1, y1, r, steps=18):
+def concave_rect_points(x0, y0, x1, y1, r, steps=18, *, join_at_edges=False):
     pts = []
     corners = [
         (x0, y0, 0.0, math.pi * 0.5),
@@ -98,6 +118,10 @@ def concave_rect_points(x0, y0, x1, y1, r, steps=18):
         (x0, y1, math.pi * 1.5, math.pi * 2.0),
     ]
     for cx, cy, a0, a1 in corners:
+        # The cartouche needs straight sides on the specified bounds. The other
+        # frame paths join the opposite arc ends, inset by the corner radius.
+        if join_at_edges:
+            a0, a1 = a1, a0
         for i in range(steps + 1):
             a = a0 + (a1 - a0) * (i / steps)
             pts.append((cx + math.cos(a) * r, cy + math.sin(a) * r))
@@ -187,29 +211,29 @@ def draw_edge_center_star(draw, cx, y, s, horizontal=True):
 def draw_top_crest(draw, cx, top_y, art_x, width, s):
     left_end = art_x + 36 * s
     right_end = width - art_x - 36 * s
-    draw.line([(left_end, top_y), (cx - 90 * s, top_y)], fill=GOLD_SOFT, width=max(1, int(1.4 * s)))
-    draw.line([(cx + 90 * s, top_y), (right_end, top_y)], fill=GOLD_SOFT, width=max(1, int(1.4 * s)))
-    draw.line([(left_end + 34 * s, top_y - 6 * s), (cx - 102 * s, top_y - 6 * s)], fill=GOLD_FAINT, width=max(1, int(1.0 * s)))
-    draw.line([(cx + 102 * s, top_y - 6 * s), (right_end - 34 * s, top_y - 6 * s)], fill=GOLD_FAINT, width=max(1, int(1.0 * s)))
+    draw.line([(left_end, top_y), (cx - 116 * s, top_y)], fill=GOLD_SOFT, width=max(1, int(1.4 * s)))
+    draw.line([(cx + 116 * s, top_y), (right_end, top_y)], fill=GOLD_SOFT, width=max(1, int(1.4 * s)))
+    draw.line([(left_end + 34 * s, top_y - 6 * s), (cx - 128 * s, top_y - 6 * s)], fill=GOLD_FAINT, width=max(1, int(1.0 * s)))
+    draw.line([(cx + 128 * s, top_y - 6 * s), (right_end - 34 * s, top_y - 6 * s)], fill=GOLD_FAINT, width=max(1, int(1.0 * s)))
 
     for side in (-1, 1):
-        draw_star4(draw, cx + side * 66 * s, top_y, 7.2 * s, 1.9 * s, GOLD_BRIGHT)
-        draw_diamond(draw, cx + side * 86 * s, top_y, 4.0 * s, 3.0 * s, fill=GOLD_MID)
-        draw_dot(draw, cx + side * 102 * s, top_y, 2.0 * s, GOLD_BRIGHT)
+        draw_star4(draw, cx + side * 92 * s, top_y, 7.2 * s, 1.9 * s, GOLD_BRIGHT)
+        draw_diamond(draw, cx + side * 112 * s, top_y, 4.0 * s, 3.0 * s, fill=GOLD_MID)
+        draw_dot(draw, cx + side * 128 * s, top_y, 2.0 * s, GOLD_BRIGHT)
         draw_dot(draw, left_end - 8 * s if side == -1 else right_end + 8 * s, top_y, 2.0 * s, GOLD_MID)
 
-    arch_w, arch_h = 54 * s, 18 * s
+    arch_w, arch_h = 80 * s, 18 * s
     draw.arc((cx - arch_w, top_y - arch_h, cx + arch_w, top_y + arch_h), start=180, end=360, fill=GOLD_MID, width=max(1, int(1.5 * s)))
     draw.arc((cx - arch_w, top_y - arch_h, cx + arch_w, top_y + arch_h), start=0, end=180, fill=GOLD_SOFT, width=max(1, int(1.2 * s)))
-    draw.line([(cx - 42 * s, top_y - arch_h - 4 * s), (cx + 42 * s, top_y - arch_h - 4 * s)], fill=GOLD_FAINT, width=max(1, int(1.0 * s)))
+    draw.line([(cx - 64 * s, top_y - arch_h - 4 * s), (cx + 64 * s, top_y - arch_h - 4 * s)], fill=GOLD_FAINT, width=max(1, int(1.0 * s)))
     draw_diamond(draw, cx, top_y - arch_h - 4 * s, 4.4 * s, 4.4 * s, fill=GOLD_BRIGHT)
 
 
 def draw_bottom_cartouche(draw, cx, plate_y, art_x, width, s):
-    cw = 316 * s
-    ch = 31 * s
-    outer_pts = concave_rect_points(cx - cw, plate_y - ch, cx + cw, plate_y + ch, 12 * s, steps=14)
-    inner_pts = concave_rect_points(cx - cw + 6 * s, plate_y - ch + 5 * s, cx + cw - 6 * s, plate_y + ch - 5 * s, 9 * s, steps=14)
+    cw, ch = CARTOUCHE_HALF_W * s, CARTOUCHE_HALF_H * s
+    iw, ih = INNER_HALF_W * s, INNER_HALF_H * s
+    outer_pts = concave_rect_points(cx - cw, plate_y - ch, cx + cw, plate_y + ch, 12 * s, steps=14, join_at_edges=True)
+    inner_pts = concave_rect_points(cx - iw, plate_y - ih, cx + iw, plate_y + ih, 9 * s, steps=14, join_at_edges=True)
     draw.polygon(outer_pts, fill=(9, 9, 13, 255), outline=GOLD_MID, width=max(1, int(2.0 * s)))
     draw.polygon(inner_pts, outline=GOLD_FAINT, width=max(1, int(1.1 * s)))
 
@@ -250,8 +274,8 @@ def build_pvd_frame(width=MASTER_W, height=MASTER_H, is_back=False):
     draw.rectangle((0, 0, w - 1, h - 1), outline=TITANIUM_LIP, width=max(1, 3 * s))
     draw.rectangle((4 * s, 4 * s, w - 4 * s, h - 4 * s), outline=(26, 28, 34, 255), width=max(1, 2 * s))
 
-    outer_pts = concave_rect_points(outer_pad, outer_pad, w - outer_pad, h - outer_pad, 18 * s, steps=18)
-    inner_pts = concave_rect_points(inner_pad, inner_pad, w - inner_pad, h - inner_pad, 14 * s, steps=18)
+    outer_pts = concave_rect_points(outer_pad, outer_pad, w - outer_pad, h - outer_pad, 18 * s, steps=18, join_at_edges=True)
+    inner_pts = concave_rect_points(inner_pad, inner_pad, w - inner_pad, h - inner_pad, 14 * s, steps=18, join_at_edges=True)
     draw.polygon(outer_pts, outline=GOLD_MID, width=max(1, int(2.6 * s)))
     draw.polygon(inner_pts, outline=GOLD_SOFT, width=max(1, int(1.4 * s)))
 
@@ -276,7 +300,7 @@ def build_pvd_frame(width=MASTER_W, height=MASTER_H, is_back=False):
         overlay = Image.blend(overlay, rot, 0.5)
     else:
         top_y = (inner_pad + art_top) // 2 + 1 * s
-        plate_y = h - (inner_pad + art_bot) // 2 + 2 * s
+        plate_y = PLATE_Y * s
         draw_top_crest(draw, cx, top_y, art_x, w, s)
         draw_bottom_cartouche(draw, cx, plate_y, art_x, w, s)
 
@@ -330,19 +354,13 @@ def compose_v2_card(art_path, cid, numeral, title_en, fit_mode="contain_black"):
         draw = ImageDraw.Draw(composed)
         cx = MASTER_W // 2
         top_y = (24 + 82) // 2 + 1
-        plate_y = MASTER_H - (24 + 118) // 2 + 2
+        plate_y = PLATE_Y
         num_text = numeral.upper()
         num_size = 28 if len(num_text) <= 4 else 21
         num_font = load_serif_font(num_size)
         draw_tracked_text(draw, cx, top_y, num_text, num_font, PLATINUM_NUM, tracking=4)
 
-        title_size = 60
-        title_font = load_title_script_font(title_size)
-        bbox = draw.textbbox((0, 0), title_en, font=title_font)
-        max_w = 585
-        if bbox[2] - bbox[0] > max_w:
-            title_size = max(38, int(title_size * max_w / (bbox[2] - bbox[0])))
-            title_font = load_title_script_font(title_size)
+        title_font = fit_title_font(title_en)
         draw_foil_script(composed, cx, plate_y, title_en, title_font)
 
     return composed
